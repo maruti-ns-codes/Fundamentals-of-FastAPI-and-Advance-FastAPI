@@ -1,0 +1,19 @@
+#Install the main packages
+#virtual env create
+py -m venv .venv  
+#activate the .venv i mean virtual environment created
+.venv\\Scripts\\activate
+#install FastAPI "unicorn"
+pip install fastapi "uvicorn[standard]" 
+#create test file with name of Test.py and run on cammand prompt
+python Test.py
+
+
+#Example with save Test.py
+# A simple Python function behaves like a service interface
+def get_greeting(name):
+    return {"message": f"Hello, {name}"}
+
+print(get_greeting("Asha"))
+
+
