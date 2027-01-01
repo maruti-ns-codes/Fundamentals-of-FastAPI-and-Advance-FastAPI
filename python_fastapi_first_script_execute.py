@@ -19,3 +19,8 @@ print(get_greeting("Asha"))
 #Remember the difference:
 #- python fastapitest.py → Executes the Python file.
 #- uvicorn fastapitest:app --reload → Starts your FastAPI web server.
+
+#Swagger UI and ReDoc
+#http://127.0.0.1:8000/docs
+#http://127.0.0.1:8000/redoc
+
