@@ -16,4 +16,6 @@ def get_greeting(name):
 
 print(get_greeting("Asha"))
 
-
+#Remember the difference:
+#- python fastapitest.py → Executes the Python file.
+#- uvicorn fastapitest:app --reload → Starts your FastAPI web server.
